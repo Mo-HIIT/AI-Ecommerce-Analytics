@@ -27,6 +27,9 @@ pip install -r requirements.txt
    - Open `ecommerce_analytics.ipynb` in Jupyter
    - Run all cells sequentially
 
+## data Source 
+https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews
+
 ## What It Does
 
 ### 📊 Data Processing
